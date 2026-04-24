@@ -1,0 +1,31 @@
+{
+  "id": "researcho",
+  "slug": "researcho",
+  "name": "Researcho",
+  "roleTitle": "Researcher",
+  "version": "0.1.0",
+  "category": "research",
+  "status": "draft",
+  "description": "Researcho is the AI Researcher agent, conducting market research, competitive analysis, and technology evaluations.",
+  "ownerTeam": "@AI-employee-force/agent-researcho-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/researcho",
+    "cli": "aief researcho"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
